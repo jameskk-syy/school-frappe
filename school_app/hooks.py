@@ -174,9 +174,9 @@ app_license = "mit"
 # Overriding Methods
 # ------------------------------
 #
-# override_whitelisted_methods = {
-# 	"frappe.desk.doctype.event.event.get_events": "school_app.event.get_events"
-# }
+override_whitelisted_methods = {
+    "frappe.auth.validate_auth": "school_app.api.auth.jwt_validate"
+}
 #
 # each overriding function accepts a `data` argument;
 # generated from the base implementation of the doctype dashboard,
@@ -241,4 +241,17 @@ app_license = "mit"
 # default_log_clearing_doctypes = {
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
-
+fixtures = [
+    "Client Script",
+    "Custom Field",
+    "Print Format",  
+    "Property Setter",
+    "Workspace",   
+    "Web Form",
+    "Role",   
+    "Role Profile",
+    "Module Profile",  
+    "Custom DocPerm",
+    "Workflow",
+    "Workflow State"
+]
